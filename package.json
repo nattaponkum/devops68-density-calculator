@@ -1,5 +1,5 @@
 {
-  "name": "density-calculator",
+  "name": "devops68-density-calculator",
   "version": "1.0.0",
   "description": "API to calculate density",
   "main": "index.js",
